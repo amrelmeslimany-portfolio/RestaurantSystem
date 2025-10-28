@@ -1,0 +1,168 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Exciting News! A New Restaurant Has Joined Us</title>
+    <style type="text/css">
+        /* Client-specific styles */
+        body, table, td, a {
+            -webkit-text-size-adjust: 100%;
+            -ms-text-size-adjust: 100%;
+        }
+
+        table, td {
+            mso-table-lspace: 0pt;
+            mso-table-rspace: 0pt;
+        }
+
+        img {
+            -ms-interpolation-mode: bicubic;
+            border: 0;
+            height: auto;
+            line-height: 100%;
+            outline: none;
+            text-decoration: none;
+        }
+
+        /* Reset styles */
+        body {
+            margin: 0 !important;
+            padding: 0 !important;
+            width: 100% !important;
+        }
+
+        /* iOS BLUE LINKS */
+        a[x-apple-data-detectors] {
+            color: inherit !important;
+            text-decoration: none !important;
+            font-size: inherit !important;
+            font-family: inherit !important;
+            font-weight: inherit !important;
+            line-height: inherit !important;
+        }
+
+        /* Main styles */
+        body {
+            font-family: Arial, sans-serif;
+            color: #333333;
+            background-color: #f7f7f7;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .header {
+            background-color: #735557;
+            padding: 20px;
+            text-align: center;
+        }
+
+            .header img {
+                max-width: 200px;
+            }
+
+        .content {
+            background-color: #ffffff;
+            padding: 30px;
+        }
+
+        .footer {
+            background-color: #f2f2f2;
+            padding: 20px;
+            text-align: center;
+            font-size: 12px;
+            color: #777777;
+        }
+
+        .button {
+            background-color: #735557;
+            color: #ffffff !important;
+            display: inline-block;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 4px;
+            font-weight: bold;
+            margin: 20px 0;
+        }
+
+        .restaurant-image {
+            width: 100%;
+            max-height: 250px;
+            object-fit: cover;
+            margin-bottom: 20px;
+        }
+
+        @media screen and (max-width: 480px) {
+            .container {
+                width: 100% !important;
+            }
+
+            .content {
+                padding: 15px !important;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Main container -->
+    <table border="0" cellpadding="0" cellspacing="0" width="100%">
+        <tr>
+            <td align="center" valign="top">
+                <table class="container" border="0" cellpadding="0" cellspacing="0" width="600">
+                    <!-- Header -->
+                    <tr>
+                        <td class="header">
+                            <img src="https://img.freepik.com/premium-vector/restaurant-logo-design_636083-178.jpg" alt="ame rest" />
+                        </td>
+                    </tr>
+
+                    <!-- Content -->
+                    <tr>
+                        <td class="content">
+                            <h1>Exciting News, {{UserName}}!</h1>
+                            <p>We're thrilled to announce that <strong>{{RestaurantName}}</strong> has joined our platform!</p>
+
+                            <img src="https://www.avikalp.com/cdn/shop/products/MWZ3115_wallpaper1.jpg?v=1653194060" alt="{{RestaurantName}}" class="restaurant-image" />
+
+                            <h2>About {{RestaurantName}}</h2>
+                            <p>Discover amazing flavors and culinary delights at our newest partner restaurant. They specialize in [cuisine type] and are known for their [signature dishes].</p>
+
+                            <h3>📍 Address</h3>
+                            <p>{{RestaurantAddress}}</p>
+
+                            <h3>🕒 Joined On</h3>
+                            <p>{{CreatedAt}}</p>
+
+                            <h2>Special Offer</h2>
+                            <p>As a welcome gift, enjoy 15% off your first order from {{RestaurantName}} when you use the code <strong>WELCOME15</strong> at checkout.</p>
+
+                            <div style="text-align: center;">
+                                <a href="https://example.com/restaurants/{{RestaurantID}}" class="button">View Restaurant</a>
+                            </div>
+
+                            <p>We know you'll love {{RestaurantName}} as much as we do. Happy dining!</p>
+
+                            <p>Best regards,<br />The AME Rest Team</p>
+                        </td>
+                    </tr>
+
+                    <!-- Footer -->
+                    <tr>
+                        <td class="footer">
+                            <p>
+                                ©
+                                <script>Date().getFullYear()</script> AME Rest. All rights reserved.
+                            </p>
+
+                            <p>Dib</p>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>
